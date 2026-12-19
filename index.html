@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>Günəş və Dəniz — Hover</title>
+    <style>
+        .deniz {
+            width: 100%;
+            height: 450px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-image: linear-gradient(
+                to bottom,
+                #ff5e3a 0%,
+                #ff9a3c 32%,
+                #ffd166 55%,
+                #3a7d8c 56%,
+                #1b5e73 72%,
+                #0d3b52 100%
+            );
+        }
+
+        .gunes-kutu {
+            position: relative;
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            overflow: hidden; 
+            cursor: pointer;
+        }
+
+        .gunes-kutu img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: opacity 0.45s ease, transform 0.45s ease;
+        }
+
+        .gunes-esas {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .gunes-gizli {
+            opacity: 0;
+            transform: scale(0.35);
+        }
+
+        .gunes-kutu:hover .gunes-esas {
+            opacity: 0;
+            transform: scale(1.25);
+        }
+
+        .gunes-kutu:hover .gunes-gizli {
+            opacity: 1;
+            transform: scale(1);
+        }
+    </style>
+</head>
+<body>
+    <div class="deniz">
+        <div class="gunes-kutu">
+            <img src="gns1.jpeg" alt="Günəş" class="gunes-esas">
+            <img src="gns2.jpeg" alt="İkinci şəkil" class="gunes-gizli">
+        </div>
+    </div>
+</body>
+</html>
